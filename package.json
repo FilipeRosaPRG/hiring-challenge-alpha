@@ -1,0 +1,29 @@
+{
+  "name": "hiring-challenge-alpha",
+  "version": "1.0.0",
+  "description": "Welcome to the Multi-Source AI Agent Challenge! In this project, you'll build an intelligent agent using Node.js and modern LLM frameworks that can answer questions by leveraging multiple data sources including SQLite databases, document files, and web content via bash commands.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FilipeRosaPRG/hiring-challenge-alpha.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FilipeRosaPRG/hiring-challenge-alpha/issues"
+  },
+  "homepage": "https://github.com/FilipeRosaPRG/hiring-challenge-alpha#readme",
+  "dependencies": {
+    "@langchain/community": "^0.3.54",
+    "@langchain/core": "^0.3.73",
+    "@langchain/google-genai": "^0.2.17",
+    "@langchain/langgraph": "^0.4.9",
+    "chalk": "^5.6.0",
+    "dotenv": "^17.2.2",
+    "sqlite3": "^5.1.7"
+  }
+}
